@@ -13,7 +13,7 @@ public class GamesApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(GamesApplication.class, args);
-        System.out.println("=============== GAMES SERVICE STARTED ===============");
+        System.out.println("=============== GAMES SERVICE STARTED =============== ");
     }
 
     @Bean
